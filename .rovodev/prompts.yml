@@ -1,0 +1,49 @@
+prompts:
+  # --- 0. SETUP & CONTEXT ---
+  - name: design-init
+    description: "design-init"
+    content_file: SKILL.md
+
+  # --- 1. STRATEGY & PLANNING ---
+  - name: product-vision
+    description: "product-vision"
+    content_file: product-vision.md
+
+  - name: product-roadmap
+    description: "product-roadmap"
+    content_file: product-roadmap.md
+
+  - name: data-model
+    description: "data-model"
+    content_file: data-model.md
+
+  # --- 2. FOUNDATION ---
+  - name: design-tokens
+    description: "design-tokens"
+    content_file: design-tokens.md
+
+  - name: design-shell
+    description: "design-shell"
+    content_file: design-shell.md
+
+  # --- 3. IMPLEMENTATION ---
+  - name: design-screen
+    description: "design-screen"
+    content_file: design-screen.md
+
+  - name: shape-section
+    description: "shape-section"
+    content_file: shape-section.md
+
+  - name: sample-data
+    description: "sample-data"
+    content_file: sample-data.md
+
+  # --- 4. UTILITIES ---
+  - name: screenshot-design
+    description: "screenshot-design"
+    content_file: screenshot-design.md
+
+  - name: export-product
+    description: "export-product"
+    content_file: export-product.md
